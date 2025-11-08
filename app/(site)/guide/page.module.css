@@ -1,0 +1,44 @@
+.guideSection {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  width: 60%;
+  margin: 0 auto;
+ 
+}
+.container-fluid {
+  width: 100%;
+
+  background-color: #9f7aea;
+}
+
+
+
+.mainWindow {
+  grid-column: span 7 / span 7;
+  display: block;
+  gap: 1rem;
+}
+
+.nostalgiaWindow {
+  background-color: #fff1f2; /* pink-100 */
+  border: 4px solid #fb7185; /* pink-400 */
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.canvasWrap {
+  padding: 2rem;
+  background: #fff;
+  margin: 1rem;
+  border: 4px solid #9f7aea; /* purple-400 */
+  border-radius: 0.5rem;
+  min-height: 24rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.descriptionArea {
+  grid-column: 1 / -1;
+
+}

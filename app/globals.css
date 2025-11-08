@@ -1,0 +1,200 @@
+/* Load Google Fonts: Sonsie One (headings), Yrsa (body), Pinyon Script (emphasis) */
+@import url('https://fonts.googleapis.com/css2?family=Sonsie+One&family=Yrsa:ital,wght@0,400;0,700;1,400&family=Pinyon+Script&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom globals (avoiding @apply to prevent postcss issues) */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  /* background image (placeholder) - place your file under /public/images/ and reference it from the site root */
+  /* Note: files in the Next `public/` folder are served from `/` at runtime. */
+  /* background-color: white; */    
+  /* background-image: url('/images/main.jpg'); */
+
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #205183;
+  /* Primary readable body font */
+  font-family: 'Yrsa', ui-serif, Georgia, 'Times New Roman', Times, serif;
+  overflow: hidden;
+}
+
+/* Headings use Sonsie One */
+h1, h2, h3 {
+  font-family: 'Pinyon Script', cursive;
+}
+
+/* Emphasis / accents use Pinyon Script */
+strong, em, .pinyon, .accent, .btn-accent {
+  font-family: 'Pinyon Script', cursive;
+}
+
+
+.intro-background {
+width: 100%;
+  height: 100%;
+  background-image: url('/images/main.jpg'); /* light pink background */
+    background-size: cover;
+margin: 0 auto;
+}
+/* Hearts 3D floating animation */
+.hearts-wrap {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  transition: transform 0.12s linear;
+  z-index: 0;
+}
+
+.heart {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  color: rgba(242, 153, 169, 0.95);
+  transform-origin: center center;
+  will-change: transform, opacity;
+  animation-name: heart-float;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@keyframes heart-float {
+  0% {
+    transform: translate3d(-50%,-50%,0) translateY(0) rotate(0deg) scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate3d(-50%,-60%,30px) rotate(18deg) scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-50%,-50%,0) rotate(0deg) scale(1);
+    opacity: 0.85;
+  }
+}
+
+/* Compact styles for the pink "love" card used on intro page */
+.love-card {
+  background-color: #fff1f2; /* tailwind bg-pink-100 */
+  border: 4px solid #f55e75; /* tailwind border-pink-400 */
+  border-radius: 0.75rem; /* rounded-lg */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  max-width: 28rem; /* ~max-w-md */
+  margin: 1.25rem auto; /* center inside container */
+  overflow: hidden;
+  margin-top: 6rem;
+}
+.love-card-header {
+  background-color: #fddce1; /* tailwind bg-pink-400 */
+  padding: 0.8rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 4px solid #ef4444; /* tailwind border-pink-500 */
+}
+.love-card-title {
+  color: #ef6565;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.love-card-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+.love-card-controls button {
+  width: 1.5rem;
+  height: 1.5rem;
+  background: #fff;
+  border: 2px solid #fb7185;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.love-card-body {
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+.love-btn {
+  flex: 1;
+  background: #fda4af; /* tailwind bg-pink-300 */
+  border: 4px solid #fb7185;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #be185d; /* text-pink-700 */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+  transition: background-color 0.15s ease;
+}
+.love-btn:hover {
+  background: #fb7185; /* tailwind pink-400 */
+  color: #fff;
+}
+
+/* Intro section compact styling */
+.intro-section {
+/* /* full viewport height */
+  display: flex;
+  align-items: center; /* vertically center content */
+}
+
+.intro-container {
+  text-align: center;
+}
+
+.intro-subtitle {
+  color: #4b5563; /* text-gray-600 */
+  margin-bottom: 2rem; /* mb-8 */
+  font-size: 1.125rem; /* text-lg */
+}
+
+.intro-cta-group {
+  display: flex;
+  justify-content: center;
+  gap: 7rem; /* gap-4 */
+}
+
+.intro-cta {
+  padding: 2rem 1.5rem; /* px-6 py-3 */
+}
+
+.intro-cta-ghost {
+  background: transparent;
+}
+
+
+.intro-title {
+margin-bottom: 10rem;
+  font-size: 2rem; /* approx Tailwind text-6xl */
+  line-height: 2.5;
+  font-family: 'Sonsie One', cursive;
+  font-weight: 650; /* extra bold */
+border-radius: 2px;
+background-color: white;
+height: 100%;
+width: 60%;
+margin: 0 auto;
+ border: 3px solid #f68f9e; /* tailwind border-pink-400 */
+  border-radius: 0.75rem; /* rounded-lg */
+
+}
+.title-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+}

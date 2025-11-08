@@ -1,0 +1,493 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[12].oneOf[12].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[12].oneOf[12].use[3]!./app/globals.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************/
+/*! tailwindcss v4.1.17 | MIT License | https://tailwindcss.com */
+@import url('https://fonts.googleapis.com/css2?family=Sonsie+One&family=Yrsa:ital,wght@0,400;0,700;1,400&family=Pinyon+Script&display=swap');
+@layer properties;
+.absolute {
+  position: absolute;
+}
+.fixed {
+  position: fixed;
+}
+.relative {
+  position: relative;
+}
+.top-1\/2 {
+  top: calc(1/2 * 100%);
+}
+.top-1\/4 {
+  top: calc(1/4 * 100%);
+}
+.right-1\/4 {
+  right: calc(1/4 * 100%);
+}
+.bottom-1\/3 {
+  bottom: calc(1/3 * 100%);
+}
+.left-1\/3 {
+  left: calc(1/3 * 100%);
+}
+.left-1\/4 {
+  left: calc(1/4 * 100%);
+}
+.-z-10 {
+  z-index: calc(10 * -1);
+}
+.z-50 {
+  z-index: 50;
+}
+.col-span-7 {
+  grid-column: span 7 / span 7;
+}
+.container {
+  width: 100%;
+}
+.mx-auto {
+  margin-inline: auto;
+}
+.flex {
+  display: flex;
+}
+.grid {
+  display: grid;
+}
+.h-1\/2 {
+  height: calc(1/2 * 100%);
+}
+.w-1\/2 {
+  width: calc(1/2 * 100%);
+}
+.w-1\/4 {
+  width: calc(1/4 * 100%);
+}
+.w-full {
+  width: 100%;
+}
+.flex-1 {
+  flex: 1;
+}
+.transform {
+  transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.grid-cols-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.flex-col {
+  flex-direction: column;
+}
+.items-center {
+  align-items: center;
+}
+.items-start {
+  align-items: flex-start;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.rounded-full {
+  border-radius: calc(infinity * 1px);
+}
+.border {
+  border-style: var(--tw-border-style);
+  border-width: 1px;
+}
+.border-2 {
+  border-style: var(--tw-border-style);
+  border-width: 2px;
+}
+.border-3 {
+  border-style: var(--tw-border-style);
+  border-width: 3px;
+}
+.border-t {
+  border-top-style: var(--tw-border-style);
+  border-top-width: 1px;
+}
+.border-r-2 {
+  border-right-style: var(--tw-border-style);
+  border-right-width: 2px;
+}
+.border-b-4 {
+  border-bottom-style: var(--tw-border-style);
+  border-bottom-width: 4px;
+}
+.border-l-2 {
+  border-left-style: var(--tw-border-style);
+  border-left-width: 2px;
+}
+.bg-gradient-to-r {
+  --tw-gradient-position: to right in oklab;
+  background-image: linear-gradient(var(--tw-gradient-stops));
+}
+.bg-gradient-to-tr {
+  --tw-gradient-position: to top right in oklab;
+  background-image: linear-gradient(var(--tw-gradient-stops));
+}
+.from-transparent {
+  --tw-gradient-from: transparent;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.bg-clip-text {
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+.object-contain {
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.object-cover {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.text-center {
+  text-align: center;
+}
+.text-\[10rem\] {
+  font-size: 10rem;
+}
+.text-transparent {
+  color: transparent;
+}
+.opacity-20 {
+  opacity: 20%;
+}
+.filter {
+  filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+  transition-timing-function: var(--tw-ease, ease);
+  transition-duration: var(--tw-duration, 0s);
+}
+.select-none {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+       user-select: none;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #205183;
+  font-family: 'Yrsa', ui-serif, Georgia, 'Times New Roman', Times, serif;
+  overflow: hidden;
+}
+h1, h2, h3 {
+  font-family: 'Pinyon Script', cursive;
+}
+strong, em, .pinyon, .accent, .btn-accent {
+  font-family: 'Pinyon Script', cursive;
+}
+.intro-background {
+  width: 100%;
+  height: 100%;
+  background-image: url('/images/main.jpg');
+  background-size: cover;
+  margin: 0 auto;
+}
+.hearts-wrap {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  transition: transform 0.12s linear;
+  z-index: 0;
+}
+.heart {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  color: rgba(242, 153, 169, 0.95);
+  transform-origin: center center;
+  will-change: transform, opacity;
+  animation-name: heart-float;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+@keyframes heart-float {
+  0% {
+    transform: translate3d(-50%,-50%,0) translateY(0) rotate(0deg) scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate3d(-50%,-60%,30px) rotate(18deg) scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-50%,-50%,0) rotate(0deg) scale(1);
+    opacity: 0.85;
+  }
+}
+.love-card {
+  background-color: #fff1f2;
+  border: 4px solid #f55e75;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  max-width: 28rem;
+  margin: 1.25rem auto;
+  overflow: hidden;
+  margin-top: 6rem;
+}
+.love-card-header {
+  background-color: #fddce1;
+  padding: 0.8rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 4px solid #ef4444;
+}
+.love-card-title {
+  color: #ef6565;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.love-card-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+.love-card-controls button {
+  width: 1.5rem;
+  height: 1.5rem;
+  background: #fff;
+  border: 2px solid #fb7185;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.love-card-body {
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+.love-btn {
+  flex: 1;
+  background: #fda4af;
+  border: 4px solid #fb7185;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #be185d;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+  transition: background-color 0.15s ease;
+}
+.love-btn:hover {
+  background: #fb7185;
+  color: #fff;
+}
+.intro-section {
+  display: flex;
+  align-items: center;
+}
+.intro-container {
+  text-align: center;
+}
+.intro-subtitle {
+  color: #4b5563;
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+}
+.intro-cta-group {
+  display: flex;
+  justify-content: center;
+  gap: 7rem;
+}
+.intro-cta {
+  padding: 2rem 1.5rem;
+}
+.intro-cta-ghost {
+  background: transparent;
+}
+.intro-title {
+  margin-bottom: 10rem;
+  font-size: 2rem;
+  line-height: 2.5;
+  font-family: 'Sonsie One', cursive;
+  font-weight: 650;
+  border-radius: 2px;
+  background-color: white;
+  height: 100%;
+  width: 60%;
+  margin: 0 auto;
+  border: 3px solid #f68f9e;
+  border-radius: 0.75rem;
+}
+.title-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-border-style: solid;
+      --tw-gradient-position: initial;
+      --tw-gradient-from: #0000;
+      --tw-gradient-via: #0000;
+      --tw-gradient-to: #0000;
+      --tw-gradient-stops: initial;
+      --tw-gradient-via-stops: initial;
+      --tw-gradient-from-position: 0%;
+      --tw-gradient-via-position: 50%;
+      --tw-gradient-to-position: 100%;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+    }
+  }
+}
+
